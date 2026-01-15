@@ -1,0 +1,11 @@
+# Ignore compiled Java files
+*.class
+
+# Ignore libraries
+WEB-INF/lib/
+
+# Ignore servlet container generated files
+WEB-INF/classes/
+
+# Ignore logs
+*.log
