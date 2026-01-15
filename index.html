@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>ShaktiSobat | Women Safety</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1 class="logo">ShaktiSobat</h1>
+  <nav>
+    <a href="#laws">Laws</a>
+    <a href="#report">Report</a>
+    <a href="#station">Police</a>
+    <a href="#sos" class="sos-btn">SOS</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-left">
+    <h2>She Will Not Stay Silent</h2>
+    <p>Justice begins with awareness. Power begins with action.</p>
+    <button onclick="scrollToSection('laws')">Know Your Rights</button>
+  </div>
+
+  <div class="hero-right">
+    <img src="Screenshot 2025-12-27 000454.png" alt="Women Strength">
+  </div>
+</section>
+
+<!-- ================= LAWS ================= -->
+<section id="laws" class="section reveal">
+  <h3>Know the Laws That Protect You</h3>
+
+  <input
+    type="text"
+    id="ipcSearch"
+    placeholder="Search IPC section (e.g. 354, stalking, rape)"
+    style="margin-bottom:20px; padding:10px; width:80%; max-width:400px;"
+  />
+
+  <div class="cards" id="ipcCards"></div>
+  <br>
+  <button id="loadMoreIPC">Show All Laws</button>
+</section>
+
+<!-- ================= REPORT ================= -->
+<section id="report" class="section dark reveal">
+  <h3>Report a Crime</h3>
+
+  <form id="reportForm" class="report-form">
+    <input type="text" name="full_name" placeholder="Full Name" required />
+    <input type="number" name="age" placeholder="Age" required />
+    <input type="tel" name="mobile" placeholder="Mobile Number" required />
+    <input type="text" name="location" placeholder="Location" required />
+    <input type="text" name="incident_type" placeholder="Incident Type" required />
+    <input type="date" name="incident_date" required />
+    <textarea name="description" placeholder="Describe the incident" required></textarea>
+    <button type="submit">Submit Report</button>
+  </form>
+</section>
+
+<!-- ================= POLICE ================= -->
+<section id="station" class="section reveal">
+  <h3>Nearest Police Stations</h3>
+  <button onclick="detectLocation()">Detect My Location</button>
+
+  <div id="policeResults" style="margin-top:20px;"></div>
+</section>
+
+<!-- ================= SOS ================= -->
+<section id="sos" class="section sos reveal">
+  <h3>Emergency SOS</h3>
+  <button class="sos-big">SEND SOS</button>
+</section>
+
+<footer>
+  <p>© 2025 ShaktiSobat</p>
+  <p class="helpline">
+    Emergency Helplines:
+    <a href="tel:112">112 – National Emergency</a> |
+    <a href="tel:181">181 – Women Helpline</a> |
+    <a href="tel:1091">1091 – Women Police</a> |
+    <a href="tel:1098">1098 – Child Helpline</a> |
+    <a href="tel:108">108 – Ambulance</a>
+  </p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,250 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: black;
+  color: white;
+}
+
+/* HEADER */
+header {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  padding: 20px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(0,0,0,0.7);
+  backdrop-filter: blur(8px);
+  z-index: 1000;
+}
+
+.logo {
+  color: red;
+  font-size: 28px;
+}
+
+nav a {
+  margin-left: 25px;
+  text-decoration: none;
+  color: white;
+}
+
+.sos-btn {
+  background: red;
+  padding: 6px 14px;
+  border-radius: 20px;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  padding: 120px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.hero-left h2 {
+  font-size: 64px;
+  color: red;
+}
+
+.hero-left p {
+  margin: 20px 0;
+  opacity: 0.8;
+}
+
+.hero-left button {
+  padding: 14px 30px;
+  border-radius: 30px;
+  border: none;
+  background: red;
+  color: white;
+  cursor: pointer;
+}
+
+.hero-right img {
+  width: 360px;
+  animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+  50% { transform: translateY(-20px); }
+}
+
+/* SECTIONS */
+.section {
+  padding: 100px 8%;
+  text-align: center;
+}
+
+.section h3 {
+  font-size: 36px;
+  color: red;
+  margin-bottom: 40px;
+}
+
+.dark {
+  background: #111;
+}
+
+/* CARDS */
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap; /* IMPORTANT for mobile */
+}
+
+.card {
+  background: #111;
+  padding: 30px;
+  width: 260px;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 20px red;
+}
+
+/* FORM */
+.report-form {
+  max-width: 400px;
+  margin: auto;
+}
+
+.report-form input,
+.report-form textarea,
+.report-form select {
+  width: 100%;
+  margin-bottom: 15px;
+  padding: 12px;
+  background: black;
+  border: 1px solid red;
+  color: white;
+  border-radius: 6px;
+}
+
+/* Fix default ugly date/select styles */
+.report-form select,
+.report-form input[type="date"] {
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+/* Focus state (IMPORTANT) */
+.report-form input:focus,
+.report-form textarea:focus,
+.report-form select:focus {
+  outline: none;
+  box-shadow: 0 0 10px red;
+}
+
+.report-form button {
+  width: 100%;
+  padding: 12px;
+  background: red;
+  border: none;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+/* SOS */
+.sos {
+  background: #150000;
+}
+
+.sos-big {
+  font-size: 20px;
+  padding: 20px 40px;
+  background: red;
+  border: none;
+  border-radius: 40px;
+  cursor: pointer;
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0% { box-shadow: 0 0 0 red; }
+  100% { box-shadow: 0 0 30px red; }
+}
+
+/* FOOTER */
+footer {
+  padding: 30px;
+  text-align: center;
+  background: #000;
+}
+
+/* REVEAL */
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: 1s;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* RESPONSIVE SAFETY */
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-right img {
+    margin-top: 40px;
+    width: 280px;
+  }
+
+  .hero-left h2 {
+    font-size: 42px;
+  }
+}
+footer {
+  padding: 30px 20px;
+  text-align: center;
+  background: #000;
+  border-top: 1px solid #222;
+}
+
+footer p {
+  margin: 6px 0;
+  font-size: 14px;
+  color: #bbb;
+}
+
+footer .helpline {
+  font-size: 13px;
+}
+
+footer .helpline a {
+  color: #ff4d4d;
+  text-decoration: none;
+  margin: 0 4px;
+  font-weight: 500;
+}
+
+footer .helpline a:hover {
+  text-decoration: underline;
+  color: #ff0000;
+}
+
+/* Mobile readability */
+@media (max-width: 600px) {
+  footer .helpline {
+    display: block;
+    line-height: 1.8;
+  }
+}
